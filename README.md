@@ -6,7 +6,9 @@ Rebellum membantu tim proyek menjawab tiga pertanyaan. Berapa kapasitas yang mas
 
 Repo ini berisi dokumentasi prototipe interaktif per **30 Desember 2026**. Aplikasi contoh berjalan di Doop. Tidak ada server, paket aplikasi, atau langkah instalasi lokal di repo ini. Gunakan data rekaan. Muat ulang frame untuk mengembalikan data awal. Membuka tautan frame lain juga memulai sesi sendiri.
 
-**Pilar 01 selesai pada 31 Desember 2026.** Untuk 18 keputusan MVP, gunakan [PRD](docs/PRD.md#keputusan-pilar-01), [peta rute produk](docs/IA.md#peta-rute-produk) dan [glosarium](GLOSSARY.md). Panduan demo menjelaskan perilaku prototipe sebelumnya.
+**Pilar 01 selesai pada 31 Desember 2026 [LOCKED].** Untuk 18 keputusan MVP, gunakan [PRD](docs/PRD.md#keputusan-pilar-01), [peta rute produk](docs/IA.md#peta-rute-produk) dan [glosarium](GLOSSARY.md).
+
+**Pilar 02 selesai pada 31 Desember 2026 [LOCKED].** Design system v2.0 (139 token, 40 master, 36 pemeriksaan WCAG 2.2 AA, 6 frame paritas Light/Dark Workspace) diselaraskan dari SOT [06 · Rebellum / Workspace](https://doop.lutfizain.my.id/c/mH5DS84HL6?page=yY6bfUSYtU). Gunakan [DESIGN.md](DESIGN.md), [referensi token dan komponen](docs/DESIGN-REFERENCE.md), serta [log riset Pilar 02](.factory/research/02.md). Panduan demo menjelaskan perilaku prototipe sebelumnya.
 
 ## Coba dalam lima menit
 

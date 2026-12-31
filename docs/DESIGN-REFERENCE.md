@@ -2,11 +2,11 @@
 
 [Beranda](../README.md) · [Panduan desain](../DESIGN.md) · [Canvas](https://doop.lutfizain.my.id/c/mH5DS84HL6)
 
-Inventaris pada 30 Desember 2026 mencakup **135 token**, **25 nilai khusus tema gelap**, dan **28 master komponen**. Nilai diambil dari metadata canvas. Gunakan nama token sebagai variabel CSS agar perubahan tema ikut diterapkan. Angka OKLCH di sini membantu perbandingan warna dan tidak mengubah token di Doop.
+Inventaris **[LOCKED] 31 Desember 2026** berdasarkan SOT halaman [06 · Rebellum / Workspace](https://doop.lutfizain.my.id/c/mH5DS84HL6?page=yY6bfUSYtU): **139 token** (+4 dipromosikan dari fallback halaman 06), **25 nilai khusus tema gelap**, dan **40 master komponen** (+12 komponen baru dari halaman 06). Gunakan nama token sebagai variabel CSS agar perubahan tema ikut diterapkan.
 
-## Komponen
+## Komponen (40 master)
 
-Nama di kolom pertama membuka frame master. ID komponen digunakan dalam definisi instance. Kolom terakhir mencatat properti, varian, nilai awal jika ada, dan slot dari Doop. Contoh toko dan invoice tetap dicantumkan karena berada di pustaka yang sama.
+### Primitif bersama & helper dokumen (16)
 
 | Master | ID komponen | Kontrak |
 | --- | --- | --- |
@@ -15,15 +15,43 @@ Nama di kolom pertama membuka frame master. ID komponen digunakan dalam definisi
 | [NavItem](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=Zlqo3Y0Zyk) | `cwgo7jxz21` | `NavItem(selected: false\|true = false, state: rest\|hover\|focus\|pressed\|disabled = rest, label: text)` |
 | [Avatar](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=7cHZvlgga9) | `cwfdc3lxlw` | `Avatar(size: md\|sm\|lg = md, photo: image)` |
 | [Status](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=qYxRGJlhKV) | `cj111ug7ez` | `Status(tone: paid\|due\|late\|draft = paid, label: text)` |
-| [InputField](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=5cDRmuN6gJ) | `cfsfy5l76a` | `InputField(state: rest\|hover\|focus\|pressed\|disabled\|error = rest, label: text, error: text)` |
+| [InputField](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=5cDRmuN6gJ) | `cfsfy5l76a` | `InputField(state: rest\|hover\|focus\|pressed\|disabled\|error = rest, label: text, error: text)` (rev 3, `type="text"`, placeholder `Enter value...`) |
 | [Checkbox](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=O11389CQkw) | `c19uezvhzs` | `Checkbox(state: rest\|hover\|focus\|pressed\|disabled = rest, label: text)` |
 | [Select](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=JXnSTlRsjo) | `cfktypg9dp` | `Select(state: rest\|hover\|focus\|pressed\|disabled = rest, label: text)` |
-| [SearchField](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=afQxD73lL4) | `c5h0k3y6n7` | `SearchField()` |
+| [SearchField](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=afQxD73lL4) | `c5h0k3y6n7` | `SearchField()` (rev 2, placeholder `Search work, RB keys, branches...`) |
 | [Toast](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=6JBH6KXigF) | `c29x3gaj2x` | `Toast(tone: success\|error = success, state: rest\|hover\|focus\|pressed\|disabled = rest, message: text)` |
 | [Skeleton](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=b_p6YPeVzz) | `clakjlsfti` | `Skeleton()` |
 | [Lockup](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=7MgkX86NRR) | `cck20ixslv` | `Lockup()` |
 | [EmptyState](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=4UMRhseiEO) | `ce9vvp5kms` | `EmptyState(title: text, hint: text)` |
 | [Metric](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=gnCyIl4OTq) | `coza823l8a` | `Metric(tint: lemon\|fog\|sage\|paper = lemon, trace: wave\|bars\|stripe = wave, label: text, value: text, delta: text)` |
+| [DocHeading](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=_SlkKxOKqb) | `cc0q17wvpa` | `DocHeading(section: text, title: text, note: text)` |
+| [Panel](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=NrWEGqoNXj) | `cx2haqyqcf` | `Panel(tint: surface\|fog\|sage\|lemon\|quiet = surface, title: text) slots: content` |
+
+### Domain Rebellum Workspace (16, termasuk 12 master baru v2.0)
+
+| Master | ID komponen | Kontrak | Kode usulan |
+| --- | --- | --- | --- |
+| [WorkspaceBar](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=5wA3AWdVe-) | `cnswmca7r6` | `WorkspaceBar() slots: brand, views, team` (override SOT halaman 06: switcher di kiri, 5 tab + `Code`, Settings + Avatar di kanan) | `src/components/ui/workspace-bar.tsx` |
+| [WorkItem](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=LyMfvtUKrz) | `c85irl5hvu` | `WorkItem(ref: text, title: text)` | `src/components/ui/work-item.tsx` |
+| [ScheduleBar](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=HkREQldl05) | `cjbs96smoz` | `ScheduleBar(tone: fog\|sage\|lemon\|alert\|soft = fog, label: text)` | `src/components/ui/schedule-bar.tsx` |
+| [BoardTask](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=5x1bVj9KUY) | `cdt0rq1qsw` | `BoardTask() slots: item, info, owner` | `src/components/ui/board-task.tsx` |
+| [WorkTypeChip](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=Hlzx8kmqtz) | `c3afgtos7a` | `WorkTypeChip(tone: key\|project\|epic\|story\|subtask = key, label: text)` | `src/components/ui/work-type-chip.tsx` |
+| [EnvStatus](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=T5lQxWmGKI) | `cl38b8nvdj` | `EnvStatus(tone: deployed\|deploying\|pending\|no-pr\|unverified\|rolled-back = deployed, label: text)` | `src/components/ui/env-status.tsx` |
+| [OvertimeBadge](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=OSolBClc1h) | `ccojkyxbj5` | `OvertimeBadge(tone: overtime\|projection\|unallocated\|within = overtime, label: text)` | `src/components/ui/overtime-badge.tsx` |
+| [FilterChip](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=EurKvpumjy) | `c2yethwhxq` | `FilterChip(state: rest\|hover\|active\|focus = rest, prefix: text, label: text)` | `src/components/ui/filter-chip.tsx` |
+| [TabStrip](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=x1tJ2Jrl8N) | `chtyqf0r2x` | `TabStrip(first: text, second: text)` | `src/components/ui/tab-strip.tsx` |
+| [PopoverSelect](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=PlPLBZsMg-) | `cpko7g0y7w` | `PopoverSelect(state: rest\|hover\|open\|focus\|disabled = rest, label: text)` | `src/components/ui/popover-select.tsx` |
+| [DateRangeTrigger](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=rjq_nAnrVy) | `cdployh9vq` | `DateRangeTrigger(state: rest\|hover\|open\|focus\|disabled = rest, range: text)` | `src/components/ui/date-range-trigger.tsx` |
+| [ProgressBar](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=aA9-NZiAit) | `c66ojb38sz` | `ProgressBar(tone: normal\|done\|over = normal, label: text, value: text)` | `src/components/ui/progress-bar.tsx` |
+| [AlertBar](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=fRYLu7NHSQ) | `c7f8baze2u` | `AlertBar(tone: danger\|info\|warning\|success = danger, message: text)` | `src/components/ui/alert-bar.tsx` |
+| [CapacitySlider](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=INLU9wjlzM) | `c24v44xakp` | `CapacitySlider(tone: normal\|over = over, title: text, readout: text)` | `src/components/ui/capacity-slider.tsx` |
+| [CodeBranchRow](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=7a43qWxxfF) | `clv5mtcb31` | `CodeBranchRow(state: rest\|hover = rest, branch: text, meta: text, task: text) slots: key, status` (rev 2) | `src/components/ui/code-branch-row.tsx` |
+| [CommitRow](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=5Ug9cHyYVo) | `cg1qwbc8kg` | `CommitRow(sha: text, message: text, meta: text) slots: key` (rev 2) | `src/components/ui/commit-row.tsx` |
+
+### Arsip kompatibilitas commerce (8, khusus halaman `05 · Screens` bagian atas)
+
+| Master | ID komponen | Kontrak |
+| --- | --- | --- |
 | [DayPlot](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=RpWh_fBmDJ) | `cst9btc55t` | `DayPlot()` |
 | [CashFlow](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=SC1OFjfdqk) | `cdrvz2sjx0` | `CashFlow(income: text, expected: text)` |
 | [InvoiceRow](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=H4zyw89xxI) | `c57gkqsjrh` | `InvoiceRow(view: row\|card = row, client: text, meta: text, amount: text) slots: portrait, status` |
@@ -32,18 +60,10 @@ Nama di kolom pertama membuka frame master. ID komponen digunakan dalam definisi
 | [Customer](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=huxYCiQHD2) | `c0eeoj8kfj` | `Customer(name: text, history: text) slots: portrait` |
 | [OrderMix](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=J-2AnmRLZa) | `cpb5zmrhow` | `OrderMix()` |
 | [Ledger](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=itTFP9ZWoB) | `cwo9fmrqdr` | `Ledger()` |
-| [DocHeading](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=_SlkKxOKqb) | `cc0q17wvpa` | `DocHeading(section: text, title: text, note: text)` |
-| [Panel](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=NrWEGqoNXj) | `cx2haqyqcf` | `Panel(tint: surface\|fog\|sage\|lemon\|quiet = surface, title: text) slots: content` |
-| [WorkspaceBar](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=5wA3AWdVe-) | `cnswmca7r6` | `WorkspaceBar() slots: brand, views, team` |
-| [WorkItem](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=LyMfvtUKrz) | `c85irl5hvu` | `WorkItem(ref: text, title: text)` |
-| [ScheduleBar](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=HkREQldl05) | `cjbs96smoz` | `ScheduleBar(tone: fog\|sage\|lemon\|alert\|soft = fog, label: text)` |
-| [BoardTask](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=5x1bVj9KUY) | `cdt0rq1qsw` | `BoardTask() slots: item, info, owner` |
 
-## Token
+## Token (139)
 
 ### Warna (63)
-
-Nilai heksadesimal mengikuti canvas. Padanan OKLCH dihitung dari sRGB, dibulatkan menjadi empat desimal untuk L, C, dan alfa, serta satu desimal untuk sudut hue. Tanda — berarti tema gelap mewarisi nilai dasar. Warna transparan tetap mencantumkan alfa.
 
 | Token | Light | Dark | OKLCH Light | OKLCH Dark |
 | --- | --- | --- | --- | --- |
@@ -72,157 +92,78 @@ Nilai heksadesimal mengikuti canvas. Padanan OKLCH dihitung dari sRGB, dibulatka
 | `--color-plot` | `#5579AD` | `#A5C9FF` | `oklch(0.5714 0.0907 257.5)` | `oklch(0.8290 0.0857 258.3)` |
 | `--color-shadow` | `#19202C12` | `#00000000` | `oklch(0.2424 0.0253 261.1 / 0.0706)` | `oklch(0.0000 0.0000 0.0 / 0.0000)` |
 | `--color-ring` | `#00000000` | `#424C59` | `oklch(0.0000 0.0000 0.0 / 0.0000)` | `oklch(0.4127 0.0254 255.1)` |
-| `--color-paper` | `#FFFFFF` | — | `oklch(1.0000 0.0000 0.0)` | — |
-| `--color-charcoal` | `#19202C` | — | `oklch(0.2424 0.0253 261.1)` | — |
-| `--color-orange` | `#F25425` | — | `oklch(0.6552 0.2021 36.2)` | — |
-| `--color-slate-50` | `#F6F7F9` | — | `oklch(0.9759 0.0029 264.5)` | — |
-| `--color-slate-100` | `#E4E8EF` | — | `oklch(0.9300 0.0104 261.8)` | — |
-| `--color-slate-200` | `#C7CEDA` | — | `oklch(0.8496 0.0183 261.3)` | — |
-| `--color-slate-400` | `#929EB1` | — | `oklch(0.6960 0.0311 259.6)` | — |
-| `--color-slate-500` | `#515D70` | — | `oklch(0.4754 0.0343 259.5)` | — |
-| `--color-slate-700` | `#344158` | — | `oklch(0.3740 0.0433 261.6)` | — |
-| `--color-slate-900` | `#19202C` | — | `oklch(0.2424 0.0253 261.1)` | — |
-| `--color-citrus-50` | `#FFFEE8` | — | `oklch(0.9920 0.0287 104.8)` | — |
-| `--color-citrus-100` | `#F4F3A7` | — | `oklch(0.9476 0.0959 107.5)` | — |
-| `--color-citrus-200` | `#DFDC65` | — | `oklch(0.8736 0.1410 107.7)` | — |
-| `--color-citrus-400` | `#A19C26` | — | `oklch(0.6763 0.1326 107.0)` | — |
-| `--color-citrus-500` | `#706B13` | — | `oklch(0.5165 0.1030 106.0)` | — |
-| `--color-citrus-700` | `#49460E` | — | `oklch(0.3856 0.0738 106.3)` | — |
-| `--color-citrus-900` | `#302F0B` | — | `oklch(0.2977 0.0534 107.7)` | — |
-| `--color-mist-50` | `#F0F6FD` | — | `oklch(0.9706 0.0114 252.1)` | — |
-| `--color-mist-100` | `#DCE6F0` | — | `oklch(0.9203 0.0174 248.0)` | — |
-| `--color-mist-200` | `#B6CCE3` | — | `oklch(0.8361 0.0402 249.5)` | — |
-| `--color-mist-400` | `#7E9FC9` | — | `oklch(0.6935 0.0722 254.7)` | — |
-| `--color-mist-500` | `#5579AD` | — | `oklch(0.5714 0.0907 257.5)` | — |
-| `--color-mist-700` | `#345889` | — | `oklch(0.4572 0.0907 256.5)` | — |
-| `--color-mist-900` | `#223959` | — | `oklch(0.3420 0.0636 256.9)` | — |
-| `--color-leaf-50` | `#F0F8ED` | — | `oklch(0.9701 0.0168 137.0)` | — |
-| `--color-leaf-100` | `#D2E4CF` | — | `oklch(0.8997 0.0341 141.2)` | — |
-| `--color-leaf-200` | `#A9CDAA` | — | `oklch(0.8126 0.0619 145.7)` | — |
-| `--color-leaf-400` | `#76A980` | — | `oklch(0.6874 0.0809 149.9)` | — |
-| `--color-leaf-500` | `#49784E` | — | `oklch(0.5271 0.0832 146.8)` | — |
-| `--color-leaf-700` | `#265D3B` | — | `oklch(0.4313 0.0814 154.0)` | — |
-| `--color-leaf-900` | `#183B26` | — | `oklch(0.3194 0.0557 155.2)` | — |
-| `--color-ember-50` | `#FFF3EE` | — | `oklch(0.9722 0.0146 44.2)` | — |
-| `--color-ember-100` | `#FFE6DC` | — | `oklch(0.9425 0.0307 43.1)` | — |
-| `--color-ember-200` | `#FFAC91` | — | `oklch(0.8186 0.1052 38.8)` | — |
-| `--color-ember-400` | `#FF835C` | — | `oklch(0.7426 0.1605 38.1)` | — |
-| `--color-ember-500` | `#F25425` | — | `oklch(0.6552 0.2021 36.2)` | — |
-| `--color-ember-700` | `#AD3512` | — | `oklch(0.5040 0.1620 35.7)` | — |
-| `--color-ember-900` | `#74260F` | — | `oklch(0.3843 0.1148 36.4)` | — |
+| `--color-paper` | `#FFFFFF` | - | `oklch(1.0000 0.0000 0.0)` | - |
+| `--color-charcoal` | `#19202C` | - | `oklch(0.2424 0.0253 261.1)` | - |
+| `--color-orange` | `#F25425` | - | `oklch(0.6552 0.2021 36.2)` | - |
+| `--color-slate-50` | `#F6F7F9` | - | `oklch(0.9759 0.0029 264.5)` | - |
+| `--color-slate-100` | `#E4E8EF` | - | `oklch(0.9300 0.0104 261.8)` | - |
+| `--color-slate-200` | `#C7CEDA` | - | `oklch(0.8496 0.0183 261.3)` | - |
+| `--color-slate-400` | `#929EB1` | - | `oklch(0.6960 0.0311 259.6)` | - |
+| `--color-slate-500` | `#515D70` | - | `oklch(0.4754 0.0343 259.5)` | - |
+| `--color-slate-700` | `#344158` | - | `oklch(0.3740 0.0433 261.6)` | - |
+| `--color-slate-900` | `#19202C` | - | `oklch(0.2424 0.0253 261.1)` | - |
+| `--color-citrus-50` | `#FFFEE8` | - | `oklch(0.9920 0.0287 104.8)` | - |
+| `--color-citrus-100` | `#F4F3A7` | - | `oklch(0.9476 0.0959 107.5)` | - |
+| `--color-citrus-200` | `#DFDC65` | - | `oklch(0.8736 0.1410 107.7)` | - |
+| `--color-citrus-400` | `#A19C26` | - | `oklch(0.6763 0.1326 107.0)` | - |
+| `--color-citrus-500` | `#706B13` | - | `oklch(0.5165 0.1030 106.0)` | - |
+| `--color-citrus-700` | `#49460E` | - | `oklch(0.3856 0.0738 106.3)` | - |
+| `--color-citrus-900` | `#302F0B` | - | `oklch(0.2977 0.0534 107.7)` | - |
+| `--color-mist-50` | `#F0F6FD` | - | `oklch(0.9706 0.0114 252.1)` | - |
+| `--color-mist-100` | `#DCE6F0` | - | `oklch(0.9203 0.0174 248.0)` | - |
+| `--color-mist-200` | `#B6CCE3` | - | `oklch(0.8361 0.0402 249.5)` | - |
+| `--color-mist-400` | `#7E9FC9` | - | `oklch(0.6935 0.0722 254.7)` | - |
+| `--color-mist-500` | `#5579AD` | - | `oklch(0.5714 0.0907 257.5)` | - |
+| `--color-mist-700` | `#345889` | - | `oklch(0.4572 0.0907 256.5)` | - |
+| `--color-mist-900` | `#223959` | - | `oklch(0.3420 0.0636 256.9)` | - |
+| `--color-leaf-50` | `#F0F8ED` | - | `oklch(0.9701 0.0168 137.0)` | - |
+| `--color-leaf-100` | `#D2E4CF` | - | `oklch(0.8997 0.0341 141.2)` | - |
+| `--color-leaf-200` | `#A9CDAA` | - | `oklch(0.8126 0.0619 145.7)` | - |
+| `--color-leaf-400` | `#76A980` | - | `oklch(0.6874 0.0809 149.9)` | - |
+| `--color-leaf-500` | `#49784E` | - | `oklch(0.5271 0.0832 146.8)` | - |
+| `--color-leaf-700` | `#265D3B` | - | `oklch(0.4313 0.0814 154.0)` | - |
+| `--color-leaf-900` | `#183B26` | - | `oklch(0.3194 0.0557 155.2)` | - |
+| `--color-ember-50` | `#FFF3EE` | - | `oklch(0.9722 0.0146 44.2)` | - |
+| `--color-ember-100` | `#FFE6DC` | - | `oklch(0.9425 0.0307 43.1)` | - |
+| `--color-ember-200` | `#FFAC91` | - | `oklch(0.8186 0.1052 38.8)` | - |
+| `--color-ember-400` | `#FF835C` | - | `oklch(0.7426 0.1605 38.1)` | - |
+| `--color-ember-500` | `#F25425` | - | `oklch(0.6552 0.2021 36.2)` | - |
+| `--color-ember-700` | `#AD3512` | - | `oklch(0.5040 0.1620 35.7)` | - |
+| `--color-ember-900` | `#74260F` | - | `oklch(0.3843 0.1148 36.4)` | - |
 
-### Radius (10)
+### Radius (12, `*` dipromosikan dari SOT halaman 06)
 
-| Token | Nilai |
-| --- | --- |
-| `--radius-4` | `4px` |
-| `--radius-8` | `8px` |
-| `--radius-12` | `12px` |
-| `--radius-16` | `16px` |
-| `--radius-20` | `20px` |
-| `--radius-24` | `24px` |
-| `--radius-28` | `28px` |
-| `--radius-32` | `32px` |
-| `--radius-40` | `40px` |
-| `--radius-999` | `999px` |
+`--radius-4`, `--radius-8`, `--radius-10 *`, `--radius-12`, `--radius-14 *`, `--radius-16`, `--radius-20`, `--radius-24`, `--radius-28`, `--radius-32`, `--radius-40`, `--radius-999`.
 
-### Jarak (22)
+### Jarak (22), Breakpoint (3 + SOT), Tipografi
 
-| Token | Nilai |
-| --- | --- |
-| `--spacing-2` | `2px` |
-| `--spacing-4` | `4px` |
-| `--spacing-6` | `6px` |
-| `--spacing-8` | `8px` |
-| `--spacing-10` | `10px` |
-| `--spacing-12` | `12px` |
-| `--spacing-14` | `14px` |
-| `--spacing-16` | `16px` |
-| `--spacing-18` | `18px` |
-| `--spacing-20` | `20px` |
-| `--spacing-24` | `24px` |
-| `--spacing-28` | `28px` |
-| `--spacing-32` | `32px` |
-| `--spacing-36` | `36px` |
-| `--spacing-40` | `40px` |
-| `--spacing-44` | `44px` |
-| `--spacing-48` | `48px` |
-| `--spacing-56` | `56px` |
-| `--spacing-64` | `64px` |
-| `--spacing-72` | `72px` |
-| `--spacing-80` | `80px` |
-| `--spacing-96` | `96px` |
+- Jarak: `--spacing-2` sampai `--spacing-96` (kelipatan 4 px utama, 2 px optis).
+- Breakpoint: `--breakpoint-640`, `--breakpoint-960`, `--breakpoint-1280` + media query responsif aplikasi `390px`, `720px`, `721px` di halaman 06 SOT.
+- Font: `--font-sans` (`"Instrument Sans", sans-serif`), `--font-body` (`"IBM Plex Sans", sans-serif`), `--font-mono` (`"IBM Plex Mono", monospace`).
+- Bobot: `--font-weight-400`, `500`, `600`, `700`.
+- Ukuran (20): `--text-11`..`--text-16`, **`--text-17 *`** (`17px`), `--text-18`, `--text-20`, `--text-22`, `--text-24`, `--text-28`, `--text-32`, `--text-36`, `--text-40`, `--text-48`, `--text-56`, `--text-64`, `--text-80`, `--text-96`.
+- Leading (5): `--leading-1`, `11` (`1.1`), `12` (`1.2`), `14` (`1.4`), `15` (`1.5`).
+- Tracking (7): `--tracking-n0055`, `--tracking-n004`, `--tracking-n0025`, `--tracking-n001`, `--tracking-0`, **`--tracking-004 *`** (`0.04em`), `--tracking-006`.
 
-### Breakpoint (3)
+## Papan sistem desain & paritas terverifikasi (2026-12-31)
 
-| Token | Nilai |
-| --- | --- |
-| `--breakpoint-640` | `640px` |
-| `--breakpoint-960` | `960px` |
-| `--breakpoint-1280` | `1280px` |
+| Papan | ID | Ukuran akhir (fitted) | Status |
+| --- | --- | --- | --- |
+| [00 · System index](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=FPMzOvVFsK) | `FPMzOvVFsK` | `1600 x 900` | Verified (`ovX=False`, `unexp=0`) |
+| [01.1 · Palette, type & corners](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=phzsG8fAZm) | `phzsG8fAZm` | `1440 x 1010` | Verified (`ovX=False`, `unexp=0`) |
+| [01.2 · Color roles & contrast](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=_-D4a1n0UA) | `_-D4a1n0UA` | `1440 x 1170` | Verified (`ovX=False`, `unexp=0`) |
+| [01.3 · Layout & motion](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=YDYPqtDdNg) | `YDYPqtDdNg` | `1440 x 1005` | Verified (`ovX=False`, `unexp=0`) |
+| [02.1 · Symbols, marks & media](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=q3xskjaFHF) | `q3xskjaFHF` | `1440 x 735` | Verified (`ovX=False`, `unexp=0`) |
+| [03.1 · Component gallery](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=A2h82WeB4x) | `A2h82WeB4x` | `1440 x 1815` | Verified (`ovX=False`, `unexp=0`) |
+| [03.2 · Interaction states](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=bdePcymOGj) | `bdePcymOGj` | `1520 x 1030` | Verified (`ovX=False`, `unexp=0`) |
+| [03.3 · Anatomy & accessibility](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=LELEKCzV7u) | `LELEKCzV7u` | `1440 x 970` | Verified (`ovX=False`, `unexp=0`) |
+| [03.4 · Usage guidelines](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=ZZ5HcnxCSx) | `ZZ5HcnxCSx` | `1440 x 810` | Verified (`ovX=False`, `unexp=0`) |
+| [04.1 · Loading, feedback & recovery](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=Pr7ifnL7Pm) | `Pr7ifnL7Pm` | `1440 x 1040` | Verified (`ovX=False`, `unexp=0`) |
+| [05 · Team capacity / 1440 / Light](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=zLWugYZ5ZN) | `zLWugYZ5ZN` | `1440 x 830` | Verified (`ovX=False`, `unexp=0`) |
+| [05 · Team capacity / 1440 / Dark](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=jh28qI7POV) | `jh28qI7POV` | `1440 x 830` | Verified (`ovX=False`, `unexp=0`) |
+| [05 · Team capacity / 390 / Light](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=Ucwyh0z15j) | `Ucwyh0z15j` | `390 x 1030` | Verified (`ovX=False`, `unexp=0`, stress OK) |
+| [05 · Team capacity / 390 / Dark](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=_rtyyvLYDb) | `_rtyyvLYDb` | `390 x 1030` | Verified (`ovX=False`, `unexp=0`) |
+| [05 · Code & Log / 1440 / Light](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=ohg0vdyGyu) | `ohg0vdyGyu` | `1440 x 635` | Verified (`ovX=False`, `unexp=0`) |
+| [05 · Code & Log / 1440 / Dark](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=5DYFy88EhB) | `5DYFy88EhB` | `1440 x 635` | Verified (`ovX=False`, `unexp=0`) |
 
-### Keluarga font (3)
-
-| Token | Nilai |
-| --- | --- |
-| `--font-sans` | `"Instrument Sans", sans-serif` |
-| `--font-body` | `"IBM Plex Sans", sans-serif` |
-| `--font-mono` | `"IBM Plex Mono", monospace` |
-
-### Ketebalan huruf (4)
-
-| Token | Nilai |
-| --- | --- |
-| `--font-weight-400` | `400` |
-| `--font-weight-500` | `500` |
-| `--font-weight-600` | `600` |
-| `--font-weight-700` | `700` |
-
-### Ukuran huruf (19)
-
-| Token | Nilai |
-| --- | --- |
-| `--text-11` | `11px` |
-| `--text-12` | `12px` |
-| `--text-13` | `13px` |
-| `--text-14` | `14px` |
-| `--text-15` | `15px` |
-| `--text-16` | `16px` |
-| `--text-18` | `18px` |
-| `--text-20` | `20px` |
-| `--text-22` | `22px` |
-| `--text-24` | `24px` |
-| `--text-28` | `28px` |
-| `--text-32` | `32px` |
-| `--text-36` | `36px` |
-| `--text-40` | `40px` |
-| `--text-48` | `48px` |
-| `--text-56` | `56px` |
-| `--text-64` | `64px` |
-| `--text-80` | `80px` |
-| `--text-96` | `96px` |
-
-### Tinggi baris (5)
-
-| Token | Nilai |
-| --- | --- |
-| `--leading-1` | `1` |
-| `--leading-11` | `1.1` |
-| `--leading-12` | `1.2` |
-| `--leading-14` | `1.4` |
-| `--leading-15` | `1.5` |
-
-### Jarak huruf (6)
-
-| Token | Nilai |
-| --- | --- |
-| `--tracking-n0055` | `-0.055em` |
-| `--tracking-n004` | `-0.04em` |
-| `--tracking-n0025` | `-0.025em` |
-| `--tracking-n001` | `-0.01em` |
-| `--tracking-0` | `0em` |
-| `--tracking-006` | `0.06em` |
-
-## Pemeliharaan
-
-Bila master atau tema berubah, ambil ulang metadata dari canvas yang sama, periksa nama, ID master, properti, slot, dan override tema. Pertahankan alias lama hanya selama frame masih memakainya. Ulangi pemeriksaan warna semantik pada latar sebenarnya. ID komponen berbeda dari ID frame presentasi dan ID instance individual.
+Lihat log lengkap verifikasi dan aturan migrasi di [.factory/research/02.md](../.factory/research/02.md).
