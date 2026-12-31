@@ -1,0 +1,865 @@
+{
+  "schemaVersion": "1.0.0",
+  "lang": "id",
+  "meta": {
+    "project": "Rebellum / Workspace",
+    "brandBadge": "Rebellum",
+    "pillarCode": "PILAR 01",
+    "pillarName": "Putaran 2 | Aturan bisnis",
+    "pageTitle": "Rebellum | Pilar 01 | Putaran 2"
+  },
+  "ui": {
+    "pageTitle": "Rebellum | Pilar 01 | Putaran 2",
+    "navAria": "Langkah keputusan produk",
+    "btnDetail": "Lihat rincian",
+    "btnSelectSingle": "Pilih",
+    "btnSelectedSingle": "Terpilih",
+    "btnToggleOn": "Terpilih",
+    "btnToggleOff": "Pilih",
+    "btnPrevStep": "Kembali",
+    "btnNextStep": "Lanjut",
+    "btnCopy": "Salin prompt",
+    "btnCopied": "Tersalin",
+    "btnCopyFallback": "Lihat teks",
+    "recFlag": "Disarankan",
+    "libRecFlag": "Disarankan",
+    "statusSelected": "Dipilih",
+    "statusReady": "Tersedia",
+    "statusActiveSingle": "Dipilih",
+    "selectionSingleBadge": "Pilih satu",
+    "selectionMultipleBadge": "Pilih beberapa",
+    "summaryKicker": "Putaran 2",
+    "noneSelected": "Belum ada pilihan",
+    "notePlaceholder": "Pengecualian, wilayah penggunaan atau masa simpan bila diketahui",
+    "noteAria": "Tambahkan catatan",
+    "previewOpen": "Tampilkan prompt",
+    "previewClose": "Sembunyikan prompt",
+    "copyReady": "Tempel prompt ke percakapan ini.",
+    "copyBlocked": "Salin teks pratinjau secara manual.",
+    "toastCopied": "Prompt tersalin. Tempel di percakapan ini.",
+    "heuristicButton": "+/-",
+    "heuristicAria": "Lihat manfaat dan konsekuensi",
+    "heuristicKicker": "Pertimbangan",
+    "modalKicker": "Rincian keputusan",
+    "modalWhat": "Cara kerja",
+    "modalFit": "Dampak untuk Rebellum",
+    "modalBestPractices": "Aturan yang diusulkan",
+    "modalDocs": "Sumber",
+    "modalClose": "Tutup",
+    "modalCloseAria": "Tutup rincian",
+    "modalConfirmSingle": "Pilih opsi ini",
+    "modalConfirmMultiAdd": "Tambahkan pilihan",
+    "modalConfirmMultiKeep": "Pertahankan dan tutup",
+    "selectedCountWord": "dipilih",
+    "noNotesWord": "Tanpa catatan tambahan.",
+    "emptyStepPrompt": "Lengkapi setiap langkah untuk menyalin prompt.",
+    "promptIntro": "Putaran kedua Pilar 01 Rebellum. Saya memilih aturan berikut.",
+    "promptNotesLabel": "Catatan",
+    "promptOutro": "Pertahankan tujuh keputusan putaran pertama. Terapkan aturan yang dipilih dan catat pengecualian.",
+    "loadTitle": "Buka data keputusan",
+    "loadSubtitle": "Pilih berkas JSON keputusan Pilar 01.",
+    "loadButton": "Pilih berkas JSON",
+    "loadErrorPrefix": "Gagal membuka data",
+    "emptyGroupMessage": "Pilih aturan pada langkah sebelumnya."
+  },
+  "output": {
+    "nextStepInstruction": "Selaraskan docs/PRD.md, docs/IA.md dan GLOSSARY.md dengan putaran 2. Pertahankan hasil putaran 1. Pisahkan tindak lanjut teknis dan tandai keputusan produk yang belum terjawab. Tetap di Pilar 01."
+  },
+  "steps": [
+    {
+      "id": "p01-a",
+      "tabLabel": "Riwayat",
+      "title": "Ke mana riwayat PR #142 masuk setelah aturan berubah?",
+      "subtitle": "P01-A. Target release/uat-q1 berpindah dari UAT ke Release. Bukti sukses asli tetap tersimpan pada kedua pilihan.",
+      "selectionMode": "single",
+      "minSelect": 1,
+      "maxSelect": 1,
+      "layoutCols": 2,
+      "autoAdvanceOnSingleSelect": false,
+      "items": [
+        {
+          "id": "awal",
+          "title": "Ikuti aturan saat rilis",
+          "subtitle": "Sukses lama tetap di UAT. Aturan baru berlaku untuk rilis berikutnya.",
+          "index": "01",
+          "tags": [],
+          "meters": [],
+          "recommended": true,
+          "defaultSelected": false,
+          "tooltip": {
+            "title": "Ikuti aturan saat rilis",
+            "sections": [
+              {
+                "tone": "positive",
+                "heading": "Manfaat",
+                "points": [
+                  "Laporan lama tetap dapat ditelusuri."
+                ]
+              },
+              {
+                "tone": "negative",
+                "heading": "Konsekuensi",
+                "points": [
+                  "Kesalahan konfigurasi lama perlu koreksi tersendiri."
+                ]
+              }
+            ]
+          },
+          "description": "Simpan kelompok environment saat bukti pertama kali dikaitkan dengan rilis. Tampilkan aturan saat itu di rincian.",
+          "fitRationale": "PM bisa menjelaskan angka UAT yang disampaikan sebelum Admin mengubah aturan.",
+          "bestPractices": [
+            "Untuk impor tanpa riwayat aturan, gunakan environment yang terbukti dari deployment. Tandai hasil ambigu sebagai belum terverifikasi."
+          ],
+          "docs": [
+            {
+              "label": "Code",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=8MSGy8Zv99"
+            },
+            {
+              "label": "GitHub Deployments",
+              "url": "https://docs.github.com/en/rest/deployments/deployments"
+            },
+            {
+              "label": "Deployment statuses",
+              "url": "https://docs.github.com/en/rest/deployments/statuses"
+            }
+          ]
+        },
+        {
+          "id": "baru",
+          "title": "Ikuti aturan terbaru",
+          "subtitle": "Kelompokkan ulang PR lama menurut aturan aktif. Tampilkan tujuan asli bukti.",
+          "index": "02",
+          "tags": [],
+          "meters": [],
+          "recommended": false,
+          "defaultSelected": false,
+          "tooltip": {
+            "title": "Ikuti aturan terbaru",
+            "sections": [
+              {
+                "tone": "positive",
+                "heading": "Manfaat",
+                "points": [
+                  "Satu perubahan berlaku seragam untuk daftar PR lama dan baru."
+                ]
+              },
+              {
+                "tone": "negative",
+                "heading": "Konsekuensi",
+                "points": [
+                  "Angka per kelompok dapat berubah meski belum ada deployment baru."
+                ]
+              }
+            ]
+          },
+          "description": "Setelah Save changes, perbarui kelompok PR termasuk pada periode lama. Bukti dengan tujuan berbeda tetap terlihat di riwayat aslinya.",
+          "fitRationale": "Sesuai cara kerja pengelompokan ulang PR pada demo Code.",
+          "bestPractices": [
+            "Jangan hitung sukses UAT sebagai bukti Release. Jelaskan bila tujuan bukti berbeda dari kelompok PR."
+          ],
+          "docs": [
+            {
+              "label": "Code",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=8MSGy8Zv99"
+            },
+            {
+              "label": "GitHub Deployments",
+              "url": "https://docs.github.com/en/rest/deployments/deployments"
+            },
+            {
+              "label": "Deployment statuses",
+              "url": "https://docs.github.com/en/rest/deployments/statuses"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p01-b-alokasi",
+      "tabLabel": "Alokasi",
+      "title": "Bagaimana membagi sisa 1,5 md ke dua hari?",
+      "subtitle": "P01-B. Maya tersedia 1 md pada Senin dan 0,5 md pada Selasa. Hari dengan kuota nol dilewati. Jika semua hari berkuota nol, tampilkan sisa yang belum teralokasi.",
+      "selectionMode": "single",
+      "minSelect": 1,
+      "maxSelect": 1,
+      "layoutCols": 2,
+      "autoAdvanceOnSingleSelect": false,
+      "items": [
+        {
+          "id": "proporsional",
+          "title": "Sesuai kuota",
+          "subtitle": "Senin 1 md dan Selasa 0,5 md.",
+          "index": "01",
+          "tags": [],
+          "meters": [],
+          "recommended": true,
+          "defaultSelected": false,
+          "tooltip": {
+            "title": "Sesuai kuota",
+            "sections": [
+              {
+                "tone": "positive",
+                "heading": "Manfaat",
+                "points": [
+                  "Beban relatif seimbang pada kedua hari."
+                ]
+              },
+              {
+                "tone": "negative",
+                "heading": "Konsekuensi",
+                "points": [
+                  "Jika kuota berubah, alokasi rencana juga berubah."
+                ]
+              }
+            ]
+          },
+          "description": "Bagi sisa estimasi menurut perbandingan kuota bersih setiap hari setelah libur dan cuti.",
+          "fitRationale": "Rencana RB-104 menyesuaikan waktu yang tersedia selama periode kerja parsial.",
+          "bestPractices": [
+            "Hitung ulang sisa rencana saat kalender berubah. Pertahankan log aktual. Tampilkan kelebihan beban jika total sisa melampaui kapasitas."
+          ],
+          "docs": [
+            {
+              "label": "Dashboard",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=A3dwV1wcam"
+            },
+            {
+              "label": "RFC 5545 bagian 3.3.4 dan 3.3.5",
+              "url": "https://www.rfc-editor.org/rfc/rfc5545.html"
+            }
+          ]
+        },
+        {
+          "id": "rata",
+          "title": "Sama rata",
+          "subtitle": "Senin 0,75 md dan Selasa 0,75 md. Selasa kelebihan 0,25 md.",
+          "index": "02",
+          "tags": [],
+          "meters": [],
+          "recommended": false,
+          "defaultSelected": false,
+          "tooltip": {
+            "title": "Sama rata",
+            "sections": [
+              {
+                "tone": "positive",
+                "heading": "Manfaat",
+                "points": [
+                  "Alokasi per hari mudah diperkirakan."
+                ]
+              },
+              {
+                "tone": "negative",
+                "heading": "Konsekuensi",
+                "points": [
+                  "Hari parsial dapat kelebihan beban walaupun periode cukup."
+                ]
+              }
+            ]
+          },
+          "description": "Bagi sisa estimasi secara merata ke setiap hari dengan kuota positif. Sorot selisih terhadap kuota bersih.",
+          "fitRationale": "Mendekati pembagian rata pada Gantt demo sambil memperlihatkan hari yang perlu dijadwal ulang.",
+          "bestPractices": [
+            "Jangan memotong sisa estimasi hanya agar muat. Tampilkan selisih per hari."
+          ],
+          "docs": [
+            {
+              "label": "Dashboard",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=A3dwV1wcam"
+            },
+            {
+              "label": "RFC 5545 bagian 3.3.4 dan 3.3.5",
+              "url": "https://www.rfc-editor.org/rfc/rfc5545.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p01-b-lembur",
+      "tabLabel": "Lembur",
+      "title": "Apakah 0,75 md pada hari dengan kuota 0,5 md termasuk lembur?",
+      "subtitle": "P01-B. Lembur di sini adalah indikator beban kerja. Kedua pilihan mengizinkan simpan dan tidak menghitung upah.",
+      "selectionMode": "single",
+      "minSelect": 1,
+      "maxSelect": 1,
+      "layoutCols": 2,
+      "autoAdvanceOnSingleSelect": false,
+      "items": [
+        {
+          "id": "bersih",
+          "title": "Ambang kuota bersih",
+          "subtitle": "Tampilkan 0,25 md atau 2 jam lembur.",
+          "index": "01",
+          "tags": [],
+          "meters": [],
+          "recommended": true,
+          "defaultSelected": false,
+          "tooltip": {
+            "title": "Ambang kuota bersih",
+            "sections": [
+              {
+                "tone": "positive",
+                "heading": "Manfaat",
+                "points": [
+                  "Peringatan mengikuti kapasitas nyata."
+                ]
+              },
+              {
+                "tone": "negative",
+                "heading": "Konsekuensi",
+                "points": [
+                  "Koreksi kalender mundur bisa mengubah jumlah lembur yang dilaporkan."
+                ]
+              }
+            ]
+          },
+          "description": "Gunakan selisih positif antara total log harian dan kuota setelah libur serta cuti.",
+          "fitRationale": "Maya langsung mengetahui beban yang melampaui ketersediaannya pada hari parsial.",
+          "bestPractices": [
+            "Pada kuota nol, seluruh aktual menjadi lembur. Hitung ulang indikator saat kuota dikoreksi tanpa mengubah log."
+          ],
+          "docs": [
+            {
+              "label": "Daily limit",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=JhbyI-BgFe"
+            },
+            {
+              "label": "Daily log",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=wgl9opQ00k"
+            },
+            {
+              "label": "Dashboard",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=A3dwV1wcam"
+            }
+          ]
+        },
+        {
+          "id": "standar",
+          "title": "Ambang tetap 1 md",
+          "subtitle": "Tampilkan 0 md lembur dan kelebihan kuota 0,25 md.",
+          "index": "02",
+          "tags": [],
+          "meters": [],
+          "recommended": false,
+          "defaultSelected": false,
+          "tooltip": {
+            "title": "Ambang tetap 1 md",
+            "sections": [
+              {
+                "tone": "positive",
+                "heading": "Manfaat",
+                "points": [
+                  "Angka lembur tidak berubah ketika kalender dikoreksi."
+                ]
+              },
+              {
+                "tone": "negative",
+                "heading": "Konsekuensi",
+                "points": [
+                  "Dua indikator bisa berbeda pada hari parsial atau hari libur."
+                ]
+              }
+            ]
+          },
+          "description": "Gunakan delapan jam sebagai ambang lembur untuk semua hari. Tandai kelebihan terhadap kuota secara terpisah.",
+          "fitRationale": "Mempertahankan definisi Daily limit di prototipe saat kalender menjadi lebih rinci.",
+          "bestPractices": [
+            "Bedakan label kelebihan kuota dari lembur. Hitung keduanya dari log aktif."
+          ],
+          "docs": [
+            {
+              "label": "Daily limit",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=JhbyI-BgFe"
+            },
+            {
+              "label": "Daily log",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=wgl9opQ00k"
+            },
+            {
+              "label": "Dashboard",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=A3dwV1wcam"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p01-c",
+      "tabLabel": "Proyeksi",
+      "title": "Jika log Maya dihapus, apakah proyeksi muncul kembali?",
+      "subtitle": "P01-C. RB-104 punya alokasi kemarin 0,5 md. Setelah log terakhir Maya dihapus, aktual terkait hilang. Proyeksi tetap di luar Burned, Planned dan Free to plan.",
+      "selectionMode": "single",
+      "minSelect": 1,
+      "maxSelect": 1,
+      "layoutCols": 2,
+      "autoAdvanceOnSingleSelect": false,
+      "items": [
+        {
+          "id": "pulih",
+          "title": "Pulihkan proyeksi",
+          "subtitle": "Tampilkan lagi 0,5 md dari alokasi hari tersebut.",
+          "index": "01",
+          "tags": [],
+          "meters": [],
+          "recommended": true,
+          "defaultSelected": false,
+          "tooltip": {
+            "title": "Pulihkan proyeksi",
+            "sections": [
+              {
+                "tone": "positive",
+                "heading": "Manfaat",
+                "points": [
+                  "Kesenjangan data terlihat kembali."
+                ]
+              },
+              {
+                "tone": "negative",
+                "heading": "Konsekuensi",
+                "points": [
+                  "Tugas yang sengaja tidak dikerjakan bisa muncul sampai alokasinya dikoreksi."
+                ]
+              }
+            ]
+          },
+          "description": "Anggap kombinasi tugas, orang dan tanggal tanpa log sebagai hari kosong lagi. Gunakan alokasi historis yang berlaku setelah koreksi yang tercatat.",
+          "fitRationale": "PM bisa melihat kembali waktu yang perlu dikonfirmasi setelah log salah dihapus.",
+          "bestPractices": [
+            "Log orang lain tidak menutup alokasi Maya. Jika alokasi dikoreksi menjadi nol, hilangkan proyeksi."
+          ],
+          "docs": [
+            {
+              "label": "Dashboard",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=A3dwV1wcam"
+            },
+            {
+              "label": "Daily log",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=wgl9opQ00k"
+            },
+            {
+              "label": "Task details",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=PhVP5siFXB"
+            }
+          ]
+        },
+        {
+          "id": "tahan",
+          "title": "Tahan proyeksi",
+          "subtitle": "Tampilkan status Log dihapus tanpa mengembalikan 0,5 md.",
+          "index": "02",
+          "tags": [],
+          "meters": [],
+          "recommended": false,
+          "defaultSelected": false,
+          "tooltip": {
+            "title": "Tahan proyeksi",
+            "sections": [
+              {
+                "tone": "positive",
+                "heading": "Manfaat",
+                "points": [
+                  "Penghapusan tidak memunculkan perkiraan lama."
+                ]
+              },
+              {
+                "tone": "negative",
+                "heading": "Konsekuensi",
+                "points": [
+                  "Penghapusan yang keliru bisa menyembunyikan waktu yang masih perlu dicatat."
+                ]
+              }
+            ]
+          },
+          "description": "Catat penghapusan sebagai pengecualian untuk tugas, orang dan hari tersebut. Tampilkan proyeksi lagi hanya setelah ada koreksi alokasi positif untuk kombinasi itu.",
+          "fitRationale": "Maya bisa membedakan log yang sengaja dibatalkan dari hari yang belum pernah diisi.",
+          "bestPractices": [
+            "Simpan jejak koreksi. Log kontributor lain tidak menggantikan log Maya."
+          ],
+          "docs": [
+            {
+              "label": "Dashboard",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=A3dwV1wcam"
+            },
+            {
+              "label": "Daily log",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=wgl9opQ00k"
+            },
+            {
+              "label": "Task details",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=PhVP5siFXB"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p01-d",
+      "tabLabel": "Akses",
+      "title": "Siapa yang dapat melihat beban per orang dan mengatur anggota?",
+      "subtitle": "P01-D. Viewer hanya melihat ringkasan dan tugas. Daily notes tetap pribadi. Hanya Owner dapat mengangkat atau mencabut Admin dan Owner. Owner terakhir dilindungi.",
+      "selectionMode": "single",
+      "minSelect": 1,
+      "maxSelect": 1,
+      "layoutCols": 3,
+      "autoAdvanceOnSingleSelect": false,
+      "items": [
+        {
+          "id": "tim",
+          "title": "Tim terbuka",
+          "subtitle": "Member melihat beban rekan. Admin mengelola Member dan Viewer.",
+          "index": "01",
+          "tags": [],
+          "meters": [],
+          "recommended": true,
+          "defaultSelected": false,
+          "tooltip": {
+            "title": "Tim terbuka",
+            "sections": [
+              {
+                "tone": "positive",
+                "heading": "Manfaat",
+                "points": [
+                  "Koordinasi dan pengelolaan tim lebih cepat."
+                ]
+              },
+              {
+                "tone": "negative",
+                "heading": "Konsekuensi",
+                "points": [
+                  "Lebih banyak anggota melihat rincian beban individu."
+                ]
+              }
+            ]
+          },
+          "description": "Owner, Admin dan Member dapat melihat beban serta My work rekan. Admin boleh mengundang, mengubah dan mencabut Member atau Viewer.",
+          "fitRationale": "Kontributor dapat menilai beban rekan sebelum mengusulkan pemindahan tugas.",
+          "bestPractices": [
+            "Sembunyikan alasan cuti dan Daily notes. Viewing as tidak mengalihkan izin untuk mencatat waktu."
+          ],
+          "docs": [
+            {
+              "label": "Members",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=OiClJyDEnF"
+            },
+            {
+              "label": "Settings",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=RUB-4Y6CkN"
+            },
+            {
+              "label": "W3C Privacy Principles bagian 2.2",
+              "url": "https://www.w3.org/TR/privacy-principles/"
+            }
+          ]
+        },
+        {
+          "id": "terbatas",
+          "title": "Rincian terbatas",
+          "subtitle": "Member hanya melihat beban sendiri dan total tim. Admin mengelola Member dan Viewer.",
+          "index": "02",
+          "tags": [],
+          "meters": [],
+          "recommended": false,
+          "defaultSelected": false,
+          "tooltip": {
+            "title": "Rincian terbatas",
+            "sections": [
+              {
+                "tone": "positive",
+                "heading": "Manfaat",
+                "points": [
+                  "Akses rincian beban individu lebih terbatas."
+                ]
+              },
+              {
+                "tone": "negative",
+                "heading": "Konsekuensi",
+                "points": [
+                  "Member perlu meminta bantuan pengelola untuk membandingkan beban."
+                ]
+              }
+            ]
+          },
+          "description": "Owner dan Admin dapat membandingkan rincian per orang. Member tetap dapat membaca tugas tim tanpa melihat My work orang lain.",
+          "fitRationale": "Cocok jika koordinator yang membagi pekerjaan.",
+          "bestPractices": [
+            "Terapkan batas yang sama pada rincian grafik dan filter per orang."
+          ],
+          "docs": [
+            {
+              "label": "Members",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=OiClJyDEnF"
+            },
+            {
+              "label": "Settings",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=RUB-4Y6CkN"
+            },
+            {
+              "label": "W3C Privacy Principles bagian 2.2",
+              "url": "https://www.w3.org/TR/privacy-principles/"
+            }
+          ]
+        },
+        {
+          "id": "owner",
+          "title": "Keanggotaan oleh Owner",
+          "subtitle": "Member melihat beban rekan. Hanya Owner mengelola undangan dan peran.",
+          "index": "03",
+          "tags": [],
+          "meters": [],
+          "recommended": false,
+          "defaultSelected": false,
+          "tooltip": {
+            "title": "Keanggotaan oleh Owner",
+            "sections": [
+              {
+                "tone": "positive",
+                "heading": "Manfaat",
+                "points": [
+                  "Tanggung jawab undangan dan pencabutan terpusat."
+                ]
+              },
+              {
+                "tone": "negative",
+                "heading": "Konsekuensi",
+                "points": [
+                  "Perubahan anggota tertunda jika Owner tidak tersedia."
+                ]
+              }
+            ]
+          },
+          "description": "Rincian per orang dapat dibaca tim penyunting. Owner memegang seluruh perubahan keanggotaan. Admin tetap mengelola kalender dan konfigurasi tim.",
+          "fitRationale": "Owner mengawasi akses workspace tanpa membatasi koordinasi pekerjaan.",
+          "bestPractices": [
+            "Batasi aksi Members sesuai peran dan pertahankan larangan mencabut Owner terakhir."
+          ],
+          "docs": [
+            {
+              "label": "Members",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=OiClJyDEnF"
+            },
+            {
+              "label": "Settings",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=RUB-4Y6CkN"
+            },
+            {
+              "label": "W3C Privacy Principles bagian 2.2",
+              "url": "https://www.w3.org/TR/privacy-principles/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p01-e",
+      "tabLabel": "Kolom",
+      "title": "Apa arti mengosongkan tanggal yang diwarisi RB-104?",
+      "subtitle": "P01-E. Epic memiliki tanggal target. Story mewarisinya lalu penyunting menghapus tanggal di Story. Aturan yang dipilih juga berlaku untuk angka. Nilai 0 tetap angka sah.",
+      "selectionMode": "single",
+      "minSelect": 1,
+      "maxSelect": 1,
+      "layoutCols": 2,
+      "autoAdvanceOnSingleSelect": false,
+      "items": [
+        {
+          "id": "kosong",
+          "title": "Kosong eksplisit",
+          "subtitle": "Tanggal Story tetap kosong, meskipun Epic memiliki nilai.",
+          "index": "01",
+          "tags": [],
+          "meters": [],
+          "recommended": true,
+          "defaultSelected": false,
+          "tooltip": {
+            "title": "Kosong eksplisit",
+            "sections": [
+              {
+                "tone": "positive",
+                "heading": "Manfaat",
+                "points": [
+                  "Tim dapat menandai bahwa tanggal induk tidak berlaku."
+                ]
+              },
+              {
+                "tone": "negative",
+                "heading": "Konsekuensi",
+                "points": [
+                  "Pengguna perlu membedakan dua aksi untuk membersihkan dan memulihkan nilai."
+                ]
+              }
+            ]
+          },
+          "description": "Bedakan belum diisi, kosong secara sengaja, dan nilai lokal. Sediakan aksi Gunakan nilai induk untuk memulihkan pewarisan.",
+          "fitRationale": "Mengikuti perilaku kolom teks pada prototipe dan memungkinkan pengecualian di Story.",
+          "bestPractices": [
+            "Wariskan nilai terdekat hanya jika belum ada pilihan lokal. Tampilkan asal nilai dan bedakan angka nol dari kosong."
+          ],
+          "docs": [
+            {
+              "label": "Add work",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=d9bID3o8de"
+            },
+            {
+              "label": "Task details",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=PhVP5siFXB"
+            },
+            {
+              "label": "Settings",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=RUB-4Y6CkN"
+            }
+          ]
+        },
+        {
+          "id": "waris",
+          "title": "Kembali mewarisi",
+          "subtitle": "Menghapus nilai lokal memulihkan tanggal dari Epic.",
+          "index": "02",
+          "tags": [],
+          "meters": [],
+          "recommended": false,
+          "defaultSelected": false,
+          "tooltip": {
+            "title": "Kembali mewarisi",
+            "sections": [
+              {
+                "tone": "positive",
+                "heading": "Manfaat",
+                "points": [
+                  "Menghapus pengecualian cukup satu aksi."
+                ]
+              },
+              {
+                "tone": "negative",
+                "heading": "Konsekuensi",
+                "points": [
+                  "Story tidak bisa tetap kosong bila leluhur memiliki nilai."
+                ]
+              }
+            ]
+          },
+          "description": "Untuk angka dan tanggal, penghapusan lokal mengembalikan nilai terdekat dari induk. Jika semua induk kosong, hasilnya kosong.",
+          "fitRationale": "Mengurangi langkah untuk mengikuti kembali rencana Epic.",
+          "bestPractices": [
+            "Beri label Pulihkan dari induk dan tampilkan nilai yang akan berlaku. Pertahankan 0 sebagai nilai lokal."
+          ],
+          "docs": [
+            {
+              "label": "Add work",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=d9bID3o8de"
+            },
+            {
+              "label": "Task details",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=PhVP5siFXB"
+            },
+            {
+              "label": "Settings",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=RUB-4Y6CkN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p01-f",
+      "tabLabel": "Retensi",
+      "title": "Bagaimana menangani catatan pribadi saat keanggotaan berakhir?",
+      "subtitle": "P01-F. Akses berhenti segera. Semua opsi mempertahankan atribusi log dan jumlah md sesuai kebijakan yang berlaku. Cantumkan wilayah dan kebutuhan masa simpan di catatan bila diketahui.",
+      "selectionMode": "single",
+      "minSelect": 1,
+      "maxSelect": 1,
+      "layoutCols": 2,
+      "autoAdvanceOnSingleSelect": false,
+      "items": [
+        {
+          "id": "minimum",
+          "title": "Hapus catatan pribadi",
+          "subtitle": "Hapus Daily notes setelah masa retensi yang berlaku. Pertahankan riwayat usaha yang diperlukan.",
+          "index": "01",
+          "tags": [],
+          "meters": [],
+          "recommended": true,
+          "defaultSelected": false,
+          "tooltip": {
+            "title": "Hapus catatan pribadi",
+            "sections": [
+              {
+                "tone": "positive",
+                "heading": "Manfaat",
+                "points": [
+                  "Mengurangi penyimpanan isi pribadi yang tidak lagi diperlukan."
+                ]
+              },
+              {
+                "tone": "negative",
+                "heading": "Konsekuensi",
+                "points": [
+                  "Catatan yang telah dihapus tidak tersedia setelah anggota kembali."
+                ]
+              }
+            ]
+          },
+          "description": "Pisahkan catatan bebas dari fakta tugas, tanggal, kontributor dan jumlah md. Terapkan kebijakan penghapusan yang disepakati untuk catatan setelah anggota keluar.",
+          "fitRationale": "PM masih dapat merekonsiliasi kapasitas tanpa menyimpan isi pribadi lebih lama dari kebutuhan.",
+          "bestPractices": [
+            "Tetapkan pemicu, jangka simpan dan pengecualian sebelum pemrosesan data nyata. Jangan tampilkan isi catatan di riwayat revisi."
+          ],
+          "docs": [
+            {
+              "label": "Members",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=OiClJyDEnF"
+            },
+            {
+              "label": "W3C Privacy Principles bagian 2.2",
+              "url": "https://www.w3.org/TR/privacy-principles/"
+            }
+          ]
+        },
+        {
+          "id": "bersama",
+          "title": "Ikuti retensi log",
+          "subtitle": "Catatan pribadi mengikuti siklus penyimpanan log induknya.",
+          "index": "02",
+          "tags": [],
+          "meters": [],
+          "recommended": false,
+          "defaultSelected": false,
+          "tooltip": {
+            "title": "Ikuti retensi log",
+            "sections": [
+              {
+                "tone": "positive",
+                "heading": "Manfaat",
+                "points": [
+                  "Satu jadwal retensi untuk entri dan catatan."
+                ]
+              },
+              {
+                "tone": "negative",
+                "heading": "Konsekuensi",
+                "points": [
+                  "Teks pribadi dapat tersimpan lebih lama daripada kebutuhan operasionalnya."
+                ]
+              }
+            ]
+          },
+          "description": "Pertahankan Daily notes selama log masih disimpan dan kebijakan mengizinkan. Setelah pencabutan, anggota tidak lagi dapat membukanya.",
+          "fitRationale": "Riwayat penjelasan tetap tersedia bagi penulis yang mendapat akses kembali selama masa penyimpanan.",
+          "bestPractices": [
+            "Tentukan jangka simpan log dan pengecualian sebelum penggunaan nyata. Owner dan Admin tidak mendapat akses ke catatan."
+          ],
+          "docs": [
+            {
+              "label": "Members",
+              "url": "https://doop.lutfizain.my.id/c/mH5DS84HL6/proto?frame=OiClJyDEnF"
+            },
+            {
+              "label": "W3C Privacy Principles bagian 2.2",
+              "url": "https://www.w3.org/TR/privacy-principles/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

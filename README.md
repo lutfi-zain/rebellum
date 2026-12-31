@@ -6,6 +6,8 @@ Rebellum membantu tim proyek menjawab tiga pertanyaan. Berapa kapasitas yang mas
 
 Repo ini berisi dokumentasi prototipe interaktif per **30 Desember 2026**. Aplikasi contoh berjalan di Doop. Tidak ada server, paket aplikasi, atau langkah instalasi lokal di repo ini. Gunakan data rekaan. Muat ulang frame untuk mengembalikan data awal. Membuka tautan frame lain juga memulai sesi sendiri.
 
+**Pilar 01 selesai pada 31 Desember 2026.** Untuk 18 keputusan MVP, gunakan [PRD](docs/PRD.md#keputusan-pilar-01), [peta rute produk](docs/IA.md#peta-rute-produk) dan [glosarium](GLOSSARY.md). Panduan demo menjelaskan perilaku prototipe sebelumnya.
+
 ## Coba dalam lima menit
 
 1. **Lihat kapasitas.** Buka Dashboard → Team capacity untuk periode Jul 2026 – Jun 2027. Empat anggota memiliki 1.044 md. Setelah 361 md terpakai dan 20 md direncanakan, tersisa **663 md**. Satu man-day (md) setara dengan delapan jam.
@@ -18,7 +20,7 @@ Repo ini berisi dokumentasi prototipe interaktif per **30 Desember 2026**. Aplik
 
 | Kebutuhan | Bacaan |
 | --- | --- |
-| Memahami tujuan, peran, ruang lingkup, dan keputusan yang masih terbuka | [Spesifikasi produk](docs/PRD.md) |
+| Memahami tujuan, peran, cakupan MVP dan kriteria penerimaan | [Spesifikasi produk](docs/PRD.md) |
 | Membuka layar tertentu atau mengikuti alur antarlayar | [Peta navigasi dan 28 frame](docs/IA.md) |
 | Mengelola pekerjaan, jadwal, dokumen, dan waktu harian | [Panduan pengguna](docs/USER-GUIDE.md) |
 | Menelusuri angka dashboard sampai ke entri waktu | [Kapasitas dan perhitungan](docs/CAPACITY.md) |
