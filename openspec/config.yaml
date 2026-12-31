@@ -5,11 +5,10 @@ presets:
 schema: spec-driven
 
 context: |
-  Project: Rebellum (lz-software-factory-lite).
+  Project: Rebellum.
   Locked contracts (read before planning):
-  - Pillar 01 [LOCKED]: docs/PRD.md, docs/IA.md, GLOSSARY.md
-  - Pillar 02 [LOCKED]: DESIGN.md, docs/DESIGN-REFERENCE.md
-  - Pillars 03-08: before writing new contracts, schemas, or code for an active pillar, run the Per-Pillar Research & Specialist Gate and log verified official URLs and dates in .factory/research/<pillar>.md (never author specs from memory).
+  - docs/PRD.md, docs/IA.md, GLOSSARY.md
+  - DESIGN.md, docs/DESIGN-REFERENCE.md
 
   Target architecture & tech stack (all changes must align):
   - Monorepo (Bun workspaces) with shared Zod schemas/types across frontend and API
@@ -49,11 +48,9 @@ rules:
     - Define UI using shadcn/ui mapped to DESIGN.md semantic tokens, Light/Dark parity, forced-colors support, z-index scale (100/200/300/350/400), and tabular-nums.
     - Detail Google OAuth redirect URIs, session/CSRF handling, and per-environment wrangler.jsonc config for staging-rebellum.lutfizain.my.id and rebellum.lutfizain.my.id.
     - "Specify the exact local test plan for EVERY task: UT (independent worked expectations, never tautological), integration (Hono + local D1 + cross-workspace negative tests + RBAC), and E2E (local Chromium desktop 1440x900 + mobile 390x844, traceparent & console-error checks)."
-    - Cite the matching .factory/research/<pillar>.md log for any newly activated Pillar 03-08 decisions.
   review:
     - Verify no task omits local UT, integration test, or E2E test coverage.
     - Verify D1 tenant/workspace isolation seam, zero raw SQL in handlers, Zod validation, PII redaction, and explicit staging vs production bindings.
-    - Verify adherence to locked Pillar 01 rules (capacity/overtime/projection, Pernah berhasil vs current state, Daily notes privacy/30-day retention) and Pillar 02 DESIGN.md tokens (no --color-slate-50 or raw hex).
   tasks:
     - Order tasks as vertical slices and keep each task verifiable end-to-end.
     - "EVERY task MUST explicitly specify its local verification covering all three layers: UT, integration test (local D1), and E2E test (local browser)."
@@ -70,5 +67,5 @@ operations:
   archive:
     guidance:
       - Confirm every task has recorded passing results for local UT, integration test, and E2E test before archiving.
-      - Confirm no Pillar 01 Non-Goals leaked into the change and affected docs/specs remain accurate for staging and production.
+      - Confirm no Non-Goals leaked into the change and affected docs/specs remain accurate for staging and production.
       - Summarize synced specs, archive path, and any follow-up verification needed on staging-rebellum.lutfizain.my.id or rebellum.lutfizain.my.id.

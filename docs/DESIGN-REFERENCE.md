@@ -165,5 +165,3 @@ Inventaris **[LOCKED] 31 Desember 2026** berdasarkan SOT halaman [06 · Rebellum
 | [05 · Team capacity / 390 / Dark](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=_rtyyvLYDb) | `_rtyyvLYDb` | `390 x 1030` | Verified (`ovX=False`, `unexp=0`) |
 | [05 · Code & Log / 1440 / Light](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=ohg0vdyGyu) | `ohg0vdyGyu` | `1440 x 635` | Verified (`ovX=False`, `unexp=0`) |
 | [05 · Code & Log / 1440 / Dark](https://doop.lutfizain.my.id/c/mH5DS84HL6?frame=5DYFy88EhB) | `5DYFy88EhB` | `1440 x 635` | Verified (`ovX=False`, `unexp=0`) |
-
-Lihat log lengkap verifikasi dan aturan migrasi di [.factory/research/02.md](../.factory/research/02.md).

@@ -1,6 +1,6 @@
 # Bahasa kerja Rebellum
 
-[Research log](.factory/research/01.md) | [Keputusan Pilar 01](docs/PRD.md#keputusan-pilar-01) | [Peta layar](docs/IA.md)
+ [Peta layar](docs/IA.md)
 
 ## Orang dan pekerjaan
 

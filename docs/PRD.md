@@ -2,9 +2,7 @@
 
 [Beranda](../README.md) · [Peta layar](IA.md) · [Glosarium](../GLOSSARY.md) · [Skenario uji](QA.md)
 
-[Research log](../.factory/research/01.md) | Pilar 01 | [LOCKED] 18/18 keputusan | 31 Desember 2026
-
-**Rilis pertama mencakup R01 sampai R10.** Tim dapat merencanakan kapasitas, mencatat pekerjaan dan menelusuri bukti rilis GitHub dalam satu workspace. Pemilik produk menyetujui [14 pilihan dari dua putaran](#keputusan-pilar-01) dan [empat keputusan akhir](#keputusan-akhir-mvp). Tidak ada keputusan produk Pilar 01 yang tertunda.
+Tim dapat merencanakan kapasitas, mencatat pekerjaan dan menelusuri bukti rilis GitHub dalam satu workspace. Pemilik produk menyetujui [14 pilihan dari dua putaran](#keputusan-pilar-01) dan [empat keputusan akhir](#keputusan-akhir-mvp). Tidak ada keputusan produk Pilar 01 yang tertunda.
 
 Dalam **uji utama**, PM menjelaskan ruang tersisa dari tugas dan catatan aktual. Di Gantt, Maya mencatat 0,5 md untuk RB-104 pada 30 Desember 2026. Dalam periode Juli 2026 sampai Juni 2027, PM melihat Burned naik dari 361 ke 361,5 md dan Planned turun dari 20 ke 19,5 md. Free to plan tetap 663 md. PM bisa membuka kembali entri yang menjelaskan perubahan ini. Angka tersebut memakai [data contoh](CAPACITY.md), termasuk riwayat simulasi, dengan kuota penuh dan tanpa pengecualian kalender.
 
@@ -24,11 +22,11 @@ Pekerjaan sehari-hari memerlukan hubungan yang sama jelasnya antara jadwal, cata
 
 Peran pekerjaan di tabel ini berbeda dari pilihan akses Owner, Admin, Member, dan Viewer. Prototipe belum menerapkan pembatasan akses menyeluruh.
 
-## Keputusan Pilar 01
+## Keputusan  01
 
 Pemilik produk mengonfirmasi kedua putaran dan empat rekomendasi terakhir pada 31 Desember 2026. Panduan yang dirujuk di bawah menggambarkan prototipe 30 Desember. Untuk perilaku MVP gunakan aturan berikut.
 
-### [Putaran pertama](../.factory/decisions/putaran-1/index.html)
+### Putaran pertama
 
 | Pokok keputusan | Pilihan | Dampak pada produk |
 | --- | --- | --- |
@@ -40,7 +38,7 @@ Pemilik produk mengonfirmasi kedua putaran dan empat rekomendasi terakhir pada 3
 | Estimasi | Tim penyunting | Owner, Admin dan Member dapat merevisi estimasi dengan riwayat di Activity. |
 | Hierarki | Nama dan tipe kolom | Pengelola dapat mengganti nama empat tingkat dan mengatur kolom teks, angka atau tanggal. |
 
-### [Putaran kedua](../.factory/decisions/index.html)
+### Putaran kedua
 
 | Pokok keputusan | Pilihan | Dampak pada produk |
 | --- | --- | --- |
@@ -150,7 +148,7 @@ Pengguna bekerja di browser desktop dan ponsel. Persona PM, koordinator, kontrib
 
 Wilayah penggunaan awal adalah Indonesia. Hentikan akses segera saat keanggotaan berakhir, termasuk saat akun ditutup. Pisahkan Daily notes dari tugas, tanggal, kontributor, jumlah md dan riwayat koreksi. Jangan salin isi pribadi ke Activity atau riwayat revisi. Hapus Daily notes milik anggota di workspace terkait 30 hari setelah keanggotaan itu berakhir. Aturan ini hanya berlaku pada catatan pribadi. Penghapusan catatan saja mempertahankan log dan atribusinya selama masih diperlukan untuk riwayat kerja yang sah, sehingga tidak mengubah Burned atau memulihkan proyeksi. Pengguna yang bergabung kembali tidak dapat memulihkan catatan yang telah dihapus.
 
-Batas 30 hari merupakan kebijakan MVP. Sebelum memproses data nyata, tinjau dasar pemrosesan, jadwal retensi log dan atribusi, penutupan workspace serta pengecualian penghapusan sesuai konteks penggunaan di Indonesia. Catat setiap penyimpangan yang diwajibkan beserta alasannya. Lihat [rujukan peninjauan](../.factory/research/01.md#penutupan-pilar-01-pada-2026-12-31).
+Batas 30 hari merupakan kebijakan MVP. Sebelum memproses data nyata, tinjau dasar pemrosesan, jadwal retensi log dan atribusi, penutupan workspace serta pengecualian penghapusan sesuai konteks penggunaan di Indonesia. Catat setiap penyimpangan yang diwajibkan beserta alasannya. 
 
 ## Skenario penerimaan MVP
 

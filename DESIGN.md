@@ -2,8 +2,6 @@
 
 [Beranda](README.md) · [Referensi lengkap token dan komponen](docs/DESIGN-REFERENCE.md) · [Peta layar](docs/IA.md) · [PRD](docs/PRD.md)
 
-[Research log](.factory/research/02.md) | Pilar 02 | **[LOCKED]** v2.0 (SOT: Page 06) | 31 Desember 2026
-
 ## 1. Tujuan visual dan sumber kebenaran
 
 Rebellum menempatkan angka kapasitas, pekerjaan, dan bukti rilis pada satu ruang kerja operasional (`Operate`). Pembaca harus bisa mengenali cakupan aktif sebelum menafsirkan angka. Judul dan pemilih periode mendahului ringkasan. Daftar tugas, rincian commit, serta aksi sekunder menyusul sesuai konteks.
@@ -157,12 +155,4 @@ Total **40 master komponen** di Doop (14 primitif bersama + 2 helper dokumen + 1
 - Logo integrasi pihak ketiga memakai vektor asli dari `search_logos` (GitHub: `https://doop.lutfizain.my.id/icons/iconify/simple-icons/github.svg`). Dilarang memakai kotak abu-abu atau inisial sebagai logo merek.
 - Avatar memakai foto asli dengan `alt=""` bila nama anggota sudah tampil di sampingnya.
 
-## 8. Verifikasi akhir & checklist Pilar 02
 
-- [x] `DESIGN.md` memuat token Light & Dark **OKLCH** + sRGB dalam gamut dengan **36 rasio kontras WCAG 2.2 AA** (`>= 4.5:1` / `>= 3:1`) dan dukungan `@media (forced-colors: active)`.
-- [x] Skala tipografi inti 5 tingkat, `tabular-nums`, constant hover weight, aturan sudut konsentris/seragam, dan skala `z-index` ditetapkan.
-- [x] `DESIGN.md` menamai referensi terverifikasi (`06 · Rebellum / Workspace`) dan menautkan [.factory/research/02.md](.factory/research/02.md).
-- [x] Seluruh primitif inti dan komponen domain Workspace mendokumentasikan `whenToUse`, `whenNotToUse`, serta state empty/skeleton/3-signal error.
-- [x] Seluruh 16 papan DS + paritas Light/Dark diuji di Chromium headless lokal (`ovX=False`, `unexp=0`, `badImg=0`) termasuk uji batas ekstrem `390x844` (88-char unbroken text, `10,440.75 md`, `124 items`), bebas artefak template dekoratif.
-
-Catatan tindak lanjut di luar penguncian Pilar 02 (migrasi `--color-slate-50` di Pilar 05, Doop remote Chromium `EAGAIN`, komentar `9vmy6yzYhE`) tercatat di [.factory/research/02.md](.factory/research/02.md#gap-di-luar-penguncian-kontrak-pilar-02).

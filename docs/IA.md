@@ -2,7 +2,7 @@
 
 [Beranda](../README.md) · [Panduan pengguna](USER-GUIDE.md) · [Pengujian](QA.md)
 
-[Research log](../.factory/research/01.md) | [PRD](PRD.md) | [Glosarium](../GLOSSARY.md) | Pilar 01 [LOCKED] | 31 Desember 2026
+ [PRD](PRD.md) | [Glosarium](../GLOSSARY.md)
 
 ## Pintu masuk
 
@@ -62,7 +62,7 @@ Halaman 05 menampilkan contoh visual toko dan invoice. Hitungan 28 frame Rebellu
 
 ## Peta rute produk
 
-Peta berikut menerapkan [18 keputusan Pilar 01](PRD.md#keputusan-pilar-01) untuk R01-R10 lengkap. Kolom Frame menunjukkan titik masuk yang paling dekat di prototipe. Proyeksi, kalender dengan cuti, kolom bertipe dan ringkasan Pernah berhasil adalah kebutuhan MVP yang belum diperagakan utuh di frame tersebut. Tautan Doop di atas tetap menunjuk kondisi awal demo. Satu pasangan frame bisa mewakili dialog, tab atau peringatan di dalam rute lain.
+Kolom Frame menunjukkan titik masuk yang paling dekat di prototipe. Proyeksi, kalender dengan cuti, kolom bertipe dan ringkasan Pernah berhasil adalah kebutuhan MVP yang belum diperagakan utuh di frame tersebut. Tautan Doop di atas tetap menunjuk kondisi awal demo. Satu pasangan frame bisa mewakili dialog, tab atau peringatan di dalam rute lain.
 
 Semua rute berawalan `/w/{workspace}` memerlukan akun dan keanggotaan aktif. Tabel menyingkat awalan itu sebagai `W`. Hak mengubah data mengikuti [matriks akses](PRD.md#hak-akses). Jika sesi berakhir, minta masuk lagi dan periksa ulang izin sebelum kembali. Jika tidak berhak, tawarkan pemilih workspace tanpa menampilkan judul atau data tujuan.
 
